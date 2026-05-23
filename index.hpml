@@ -1,0 +1,1961 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eksplorasi Ragam Hias Sederhana</title>
+    <!-- Google Fonts untuk tipografi premium -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome untuk Icon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        /* CSS RESET & VARIABLES */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            user-select: none;
+            -webkit-user-select: none;
+        }
+
+        :root {
+            --primary-light: #fff0f3;
+            --primary: #ff4d6d;
+            --primary-dark: #c9184a;
+            --primary-gradient: linear-gradient(135deg, #ff758f 0%, #ff4d6d 100%);
+            --bg-gradient: linear-gradient(180deg, #fff0f3 0%, #ffe5ec 100%);
+            --dark-text: #2b2d42;
+            --light-text: #ffffff;
+            --gray-light: #f8f9fa;
+            --gray-border: #e9ecef;
+            --success: #2ec4b6;
+            --danger: #e63946;
+            --shadow-sm: 0 2px 8px rgba(255, 77, 109, 0.08);
+            --shadow-md: 0 8px 24px rgba(255, 77, 109, 0.12);
+            --shadow-lg: 0 16px 40px rgba(255, 77, 109, 0.2);
+            --transition-speed: 0.3s;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background: var(--bg-gradient);
+            color: var(--dark-text);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            overflow-x: hidden;
+        }
+
+        /* UTILITIES */
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 12px 24px;
+            border-radius: 12px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            cursor: pointer;
+            transition: all var(--transition-speed) cubic-bezier(0.4, 0, 0.2, 1);
+            border: none;
+            outline: none;
+            text-align: center;
+        }
+
+        .btn-primary {
+            background: var(--primary-gradient);
+            color: var(--light-text);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-md);
+            filter: brightness(1.05);
+        }
+
+        .btn-primary:active {
+            transform: translateY(0);
+        }
+
+        .btn-secondary {
+            background: white;
+            color: var(--primary);
+            border: 2px solid var(--primary);
+        }
+
+        .btn-secondary:hover {
+            background: var(--primary-light);
+            transform: translateY(-1px);
+        }
+
+        .card {
+            background: white;
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: var(--shadow-md);
+            border: 1px solid rgba(255, 117, 143, 0.15);
+        }
+
+        .text-highlight {
+            color: var(--primary-dark);
+            font-weight: 700;
+            background: rgba(255, 77, 109, 0.1);
+            padding: 2px 8px;
+            border-radius: 4px;
+        }
+
+        /* HEADER & NAVBAR */
+        header {
+            background: white;
+            box-shadow: var(--shadow-sm);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 2px solid rgba(255, 77, 109, 0.1);
+        }
+
+        .navbar-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 75px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 1.25rem;
+            font-weight: 800;
+            color: var(--primary-dark);
+        }
+
+        .logo i {
+            font-size: 1.6rem;
+            background: var(--primary-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* NAV MENU */
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 8px;
+        }
+
+        .nav-item {
+            position: relative;
+        }
+
+        .nav-link {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 10px 18px;
+            text-decoration: none;
+            color: #5c677d;
+            font-weight: 600;
+            font-size: 0.95rem;
+            border-radius: 10px;
+            transition: all var(--transition-speed) ease;
+            cursor: pointer;
+        }
+
+        .nav-link:hover {
+            color: var(--primary);
+            background: var(--primary-light);
+        }
+
+        .nav-link.active {
+            color: var(--light-text);
+            background: var(--primary-gradient);
+        }
+
+        /* UTILITY BUTTONS (FULLSCREEN, AUDIO) */
+        .utility-controls {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .util-btn {
+            background: var(--gray-light);
+            border: 1px solid var(--gray-border);
+            color: #5c677d;
+            width: 44px;
+            height: 44px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: all var(--transition-speed) ease;
+        }
+
+        .util-btn:hover {
+            color: var(--primary);
+            background: var(--primary-light);
+            border-color: var(--primary);
+            transform: scale(1.05);
+        }
+
+        .util-btn.active {
+            background: var(--primary);
+            color: white;
+            border-color: var(--primary);
+        }
+
+        /* PROFILE SECTION - FLOATING IN HEAD OR BODY */
+        .student-bar {
+            background: #ffe5ec;
+            padding: 10px 0;
+            border-bottom: 1px solid rgba(255, 77, 109, 0.1);
+        }
+
+        .student-bar-inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .student-info-display {
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--primary-dark);
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .student-info-display span {
+            background: white;
+            padding: 4px 12px;
+            border-radius: 20px;
+            border: 1px solid rgba(255, 77, 109, 0.2);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .btn-edit-profile {
+            font-size: 0.8rem;
+            padding: 6px 12px;
+            background: white;
+            color: var(--primary-dark);
+            border: 1px solid var(--primary);
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .btn-edit-profile:hover {
+            background: var(--primary);
+            color: white;
+        }
+
+        /* MAIN CONTENT & PAGES */
+        main {
+            flex-grow: 1;
+            padding: 40px 0;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .page {
+            display: none;
+            opacity: 0;
+            transform: translateY(15px);
+            transition: opacity 0.4s ease, transform 0.4s ease;
+        }
+
+        .page.active {
+            display: block;
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* MODAL PROFILE INPUT (AT START) */
+        .modal-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.4);
+            backdrop-filter: blur(8px);
+            z-index: 200;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.3s ease;
+        }
+
+        .modal-overlay.active {
+            opacity: 1;
+            pointer-events: auto;
+        }
+
+        .modal-content {
+            background: white;
+            border-radius: 24px;
+            padding: 35px;
+            width: 100%;
+            max-width: 480px;
+            box-shadow: var(--shadow-lg);
+            border: 2px solid var(--primary-light);
+            transform: scale(0.9);
+            transition: transform 0.3s ease;
+        }
+
+        .modal-overlay.active .modal-content {
+            transform: scale(1);
+        }
+
+        .modal-header {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .modal-header i {
+            font-size: 3rem;
+            color: var(--primary);
+            margin-bottom: 15px;
+            background: var(--primary-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .modal-header h3 {
+            font-size: 1.5rem;
+            color: var(--primary-dark);
+            font-weight: 800;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+            text-align: left;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 0.9rem;
+            font-weight: 700;
+            color: #4a5568;
+            margin-bottom: 8px;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 12px 16px;
+            border-radius: 12px;
+            border: 2px solid var(--gray-border);
+            font-family: inherit;
+            font-size: 0.95rem;
+            transition: border-color 0.2s ease, box-shadow 0.2s ease;
+            outline: none;
+        }
+
+        .form-control:focus {
+            border-color: var(--primary);
+            box-shadow: 0 0 0 4px rgba(255, 77, 109, 0.15);
+        }
+
+        /* 1. BERANDA PAGE */
+        .hero-section {
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .hero-text h1 {
+            font-size: 3rem;
+            line-height: 1.2;
+            font-weight: 800;
+            color: var(--primary-dark);
+            margin-bottom: 20px;
+        }
+
+        .hero-text p.sub {
+            font-size: 1.1rem;
+            color: #5c677d;
+            margin-bottom: 24px;
+            line-height: 1.6;
+        }
+
+        .learning-objectives {
+            background: #fff;
+            padding: 24px;
+            border-radius: 16px;
+            border-left: 5px solid var(--primary);
+            box-shadow: var(--shadow-sm);
+            margin-bottom: 30px;
+        }
+
+        .learning-objectives h4 {
+            font-weight: 700;
+            color: var(--primary-dark);
+            font-size: 1.05rem;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .learning-objectives p {
+            font-size: 0.95rem;
+            color: #4a5568;
+            line-height: 1.5;
+        }
+
+        .hero-visual {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+        }
+
+        .hero-illustration {
+            width: 100%;
+            max-width: 400px;
+            height: 400px;
+            background: white;
+            border-radius: 30px;
+            box-shadow: var(--shadow-lg);
+            border: 2px solid rgba(255, 77, 109, 0.2);
+            overflow: hidden;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 20px;
+        }
+
+        .illustration-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            flex-grow: 1;
+            margin-top: 10px;
+        }
+
+        .ill-card {
+            background: var(--primary-light);
+            border-radius: 15px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            border: 1px dashed var(--primary);
+            transition: all 0.3s ease;
+        }
+
+        .ill-card i {
+            font-size: 2rem;
+            color: var(--primary);
+            margin-bottom: 10px;
+        }
+
+        .ill-card span {
+            font-size: 0.8rem;
+            font-weight: 700;
+            color: var(--primary-dark);
+        }
+
+        /* 2. MATERI PAGE */
+        .materi-layout {
+            display: grid;
+            grid-template-columns: 320px 1fr;
+            gap: 30px;
+        }
+
+        .materi-sidebar {
+            background: white;
+            border-radius: 20px;
+            padding: 24px;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid var(--gray-border);
+            height: fit-content;
+        }
+
+        .materi-sidebar h4 {
+            color: var(--primary-dark);
+            font-weight: 700;
+            margin-bottom: 15px;
+            font-size: 1.1rem;
+        }
+
+        .materi-nav-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .materi-nav-btn {
+            width: 100%;
+            padding: 12px 16px;
+            border-radius: 10px;
+            background: var(--gray-light);
+            color: #5c677d;
+            border: 1px solid var(--gray-border);
+            text-align: left;
+            font-family: inherit;
+            font-weight: 600;
+            font-size: 0.9rem;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .materi-nav-btn:hover {
+            background: var(--primary-light);
+            color: var(--primary);
+            border-color: var(--primary-light);
+        }
+
+        .materi-nav-btn.active {
+            background: var(--primary-gradient);
+            color: white;
+            border-color: var(--primary);
+        }
+
+        .materi-content-card {
+            display: none;
+        }
+
+        .materi-content-card.active {
+            display: block;
+            animation: fadeIn 0.4s ease forwards;
+        }
+
+        .materi-interactive-click {
+            background: #fff0f3;
+            border: 2px dashed var(--primary);
+            border-radius: 16px;
+            padding: 20px;
+            margin: 20px 0;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .materi-interactive-click:hover {
+            background: #ffe5ec;
+            transform: translateY(-2px);
+        }
+
+        .popover-detail {
+            display: none;
+            background: white;
+            border-radius: 12px;
+            padding: 15px;
+            margin-top: 15px;
+            border: 1px solid var(--primary);
+            box-shadow: var(--shadow-md);
+            animation: slideDown 0.3s ease forwards;
+            text-align: left;
+        }
+
+        .motif-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 20px;
+            margin-top: 24px;
+        }
+
+        .motif-item {
+            background: var(--gray-light);
+            border-radius: 16px;
+            padding: 15px;
+            text-align: center;
+            border: 1px solid var(--gray-border);
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .motif-item:hover {
+            transform: scale(1.05);
+            border-color: var(--primary);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .motif-svg-wrapper {
+            background: white;
+            border-radius: 12px;
+            height: 120px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 12px;
+            border: 1px solid var(--gray-border);
+        }
+
+        .motif-item p {
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: var(--dark-text);
+        }
+
+        /* 3. LATIHAN PAGE */
+        .latihan-dashboard {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .latihan-progress-bar {
+            background: #e9ecef;
+            height: 8px;
+            border-radius: 4px;
+            width: 100%;
+            margin-bottom: 25px;
+            overflow: hidden;
+            display: flex;
+        }
+
+        .progress-fill {
+            background: var(--primary-gradient);
+            width: 0%;
+            height: 100%;
+            transition: width 0.3s ease;
+        }
+
+        .exercise-card {
+            display: none;
+            background: white;
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: var(--shadow-md);
+            border: 1px solid rgba(255, 117, 143, 0.15);
+            margin-bottom: 20px;
+        }
+
+        .exercise-card.active {
+            display: block;
+            animation: fadeIn 0.4s ease forwards;
+        }
+
+        /* BENAR SALAH STYLE */
+        .bs-options {
+            display: flex;
+            gap: 20px;
+            margin-top: 25px;
+        }
+
+        .bs-btn {
+            flex: 1;
+            padding: 20px;
+            border-radius: 16px;
+            font-size: 1.1rem;
+            font-weight: 700;
+            border: 2px solid var(--gray-border);
+            background: white;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .bs-btn-benar:hover, .bs-btn-benar.selected {
+            border-color: var(--success);
+            background: #eafaf1;
+            color: #1b4d3e;
+        }
+
+        .bs-btn-salah:hover, .bs-btn-salah.selected {
+            border-color: var(--danger);
+            background: #fdf2f2;
+            color: #5c1d24;
+        }
+
+        /* MATCHING (MENCOCOKKAN) STYLE */
+        .matching-container {
+            display: flex;
+            justify-content: space-between;
+            position: relative;
+            margin-top: 25px;
+            gap: 40px;
+        }
+
+        .matching-column {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            width: 45%;
+            z-index: 2;
+        }
+
+        .match-node {
+            background: white;
+            border: 2px solid var(--gray-border);
+            padding: 15px;
+            border-radius: 12px;
+            cursor: pointer;
+            font-size: 0.9rem;
+            font-weight: 600;
+            transition: all 0.2s ease;
+            text-align: center;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .match-node:hover {
+            border-color: var(--primary);
+            background: var(--primary-light);
+        }
+
+        .match-node.selected {
+            border-color: var(--primary-dark);
+            background: var(--primary-gradient);
+            color: white;
+            box-shadow: var(--shadow-md);
+        }
+
+        .match-node.paired {
+            background: #eafaf1;
+            border-color: var(--success);
+            color: #1b4d3e;
+            cursor: not-allowed;
+        }
+
+        /* DRAG AND DROP STYLE */
+        .drag-drop-container {
+            margin-top: 25px;
+        }
+
+        .drag-items-pool {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-bottom: 25px;
+            padding: 15px;
+            background: var(--gray-light);
+            border: 2px dashed var(--gray-border);
+            border-radius: 16px;
+            min-height: 80px;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .drag-item {
+            background: white;
+            border: 1px solid var(--primary-light);
+            padding: 12px 20px;
+            border-radius: 10px;
+            cursor: grab;
+            font-size: 0.9rem;
+            font-weight: 700;
+            color: var(--primary-dark);
+            box-shadow: var(--shadow-sm);
+            transition: transform 0.2s ease, opacity 0.2s ease;
+        }
+
+        .drag-item:active {
+            cursor: grabbing;
+            transform: scale(0.95);
+        }
+
+        .drop-zones-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .drop-zone {
+            background: white;
+            border: 2px dashed var(--primary);
+            border-radius: 16px;
+            padding: 20px;
+            min-height: 180px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            transition: all 0.3s ease;
+        }
+
+        .drop-zone.drag-over {
+            background: var(--primary-light);
+            transform: scale(1.02);
+        }
+
+        .drop-zone h5 {
+            text-align: center;
+            font-size: 1rem;
+            font-weight: 800;
+            color: var(--primary-dark);
+            border-bottom: 2px solid var(--primary-light);
+            padding-bottom: 8px;
+            margin-bottom: 8px;
+        }
+
+        /* FEEDBACK AREA FOR ALL LATIHAN */
+        .feedback-area {
+            margin-top: 20px;
+            padding: 15px 20px;
+            border-radius: 12px;
+            display: none;
+            font-size: 0.95rem;
+            font-weight: 600;
+            line-height: 1.5;
+            animation: slideDown 0.3s ease forwards;
+        }
+
+        .feedback-correct {
+            background: #eafaf1;
+            color: #1b4d3e;
+            border-left: 5px solid var(--success);
+        }
+
+        .feedback-wrong {
+            background: #fdf2f2;
+            color: #5c1d24;
+            border-left: 5px solid var(--danger);
+        }
+
+        .exercise-nav {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 25px;
+        }
+
+        /* 4. REFLEKSI PAGE */
+        .refleksi-form {
+            max-width: 650px;
+            margin: 0 auto;
+        }
+
+        .refleksi-card {
+            margin-bottom: 24px;
+        }
+
+        .refleksi-card h4 {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--primary-dark);
+            margin-bottom: 12px;
+        }
+
+        .refleksi-textarea {
+            width: 100%;
+            height: 120px;
+            padding: 15px;
+            border-radius: 12px;
+            border: 2px solid var(--gray-border);
+            font-family: inherit;
+            font-size: 0.95rem;
+            resize: none;
+            outline: none;
+            transition: border-color 0.2s ease;
+        }
+
+        .refleksi-textarea:focus {
+            border-color: var(--primary);
+        }
+
+        /* 5. PENGEMBANG PAGE */
+        .developer-section {
+            max-width: 500px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .dev-avatar {
+            width: 120px;
+            height: 120px;
+            background: var(--primary-gradient);
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            color: white;
+            box-shadow: var(--shadow-md);
+            border: 4px solid white;
+        }
+
+        .developer-section h3 {
+            font-size: 1.6rem;
+            font-weight: 800;
+            color: var(--primary-dark);
+            margin-bottom: 6px;
+        }
+
+        .developer-section p.role {
+            font-size: 1rem;
+            color: var(--primary);
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        .dev-socials {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        /* KEYFRAMES */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(15px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes slideDown {
+            from { opacity: 0; transform: translateY(-10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* RESPONSIVE DESIGN */
+        
+        /* HP Mode / Portrait (Max Width: 768px) */
+        @media (max-width: 768px) {
+            .navbar-container {
+                height: auto;
+                flex-direction: column;
+                padding: 15px 0;
+                gap: 15px;
+            }
+
+            .logo {
+                font-size: 1.1rem;
+            }
+
+            .nav-menu {
+                width: 100%;
+                overflow-x: auto;
+                padding-bottom: 5px;
+                justify-content: flex-start;
+                -webkit-overflow-scrolling: touch;
+            }
+
+            .nav-link {
+                padding: 8px 14px;
+                font-size: 0.85rem;
+                white-space: nowrap;
+            }
+
+            .utility-controls {
+                position: absolute;
+                top: 15px;
+                right: 20px;
+            }
+
+            .util-btn {
+                width: 36px;
+                height: 36px;
+                font-size: 0.95rem;
+            }
+
+            main {
+                padding: 20px 0;
+            }
+
+            /* Hero Beranda */
+            .hero-section {
+                grid-template-columns: 1fr;
+                gap: 20px;
+                text-align: center;
+            }
+
+            .hero-text h1 {
+                font-size: 2rem;
+            }
+
+            .learning-objectives {
+                text-align: left;
+            }
+
+            .hero-visual {
+                order: -1;
+            }
+
+            .hero-illustration {
+                height: 250px;
+            }
+
+            /* Materi */
+            .materi-layout {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .materi-sidebar {
+                width: 100%;
+            }
+
+            .materi-nav-list {
+                flex-direction: row;
+                overflow-x: auto;
+                padding-bottom: 5px;
+            }
+
+            .materi-nav-btn {
+                white-space: nowrap;
+                font-size: 0.8rem;
+                padding: 10px 14px;
+            }
+
+            /* Latihan */
+            .bs-options {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .matching-container {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .matching-column {
+                width: 100%;
+            }
+
+            .drop-zones-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .drop-zone {
+                min-height: 150px;
+            }
+        }
+
+        /* Desktop Mode (Min Width: 769px) */
+        @media (min-width: 769px) {
+            /* General alignment and layout settings if required */
+        }
+    </style>
+</head>
+<body>
+
+    <!-- STUDENT BAR (PROFILE HEADER) -->
+    <section class="student-bar">
+        <div class="container student-bar-inner">
+            <div class="student-info-display">
+                <i class="fa-solid fa-graduation-cap"></i>
+                <span>Siswa: <strong id="bar-name">Belum Diisi</strong></span>
+                <span>Kelas: <strong id="bar-class">-</strong></span>
+                <span>Asal Sekolah: <strong id="bar-school">-</strong></span>
+            </div>
+            <button class="btn-edit-profile" onclick="openProfileModal()">
+                <i class="fa-solid fa-user-edit"></i> Ubah Profil
+            </button>
+        </div>
+    </section>
+
+    <!-- HEADER / NAVBAR -->
+    <header>
+        <div class="container navbar-container">
+            <div class="logo">
+                <i class="fa-solid fa-palette"></i>
+                <span>NusantaraRupa</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <span class="nav-link active" onclick="switchPage('beranda', this)">
+                        <i class="fa-solid fa-house"></i> Beranda
+                    </span>
+                </li>
+                <li class="nav-item">
+                    <span class="nav-link" onclick="switchPage('materi', this)">
+                        <i class="fa-solid fa-book-open"></i> Materi
+                    </span>
+                </li>
+                <li class="nav-item">
+                    <span class="nav-link" onclick="switchPage('latihan', this)">
+                        <i class="fa-solid fa-puzzle-piece"></i> Latihan
+                    </span>
+                </li>
+                <li class="nav-item">
+                    <span class="nav-link" onclick="switchPage('refleksi', this)">
+                        <i class="fa-solid fa-brain"></i> Refleksi
+                    </span>
+                </li>
+                <li class="nav-item">
+                    <span class="nav-link" onclick="switchPage('pengembang', this)">
+                        <i class="fa-solid fa-circle-info"></i> Pengembang
+                    </span>
+                </li>
+            </ul>
+            <div class="utility-controls">
+                <button class="util-btn" id="audio-toggle" onclick="toggleAudio()" title="Musik Latar">
+                    <i class="fa-solid fa-volume-xmark"></i>
+                </button>
+                <button class="util-btn" id="fs-toggle" onclick="toggleFullScreen()" title="Layar Penuh">
+                    <i class="fa-solid fa-expand"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN APP WRAPPER -->
+    <main class="container">
+
+        <!-- 1. BERANDA PAGE -->
+        <section id="beranda" class="page active">
+            <div class="hero-section">
+                <div class="hero-text">
+                    <h1>Eksplorasi Ragam Hias Sederhana</h1>
+                    <p class="sub">Belajar mengenal kekayaan budaya bangsa melalui motif hias tradisional Indonesia yang indah dan sarat akan makna.</p>
+                    
+                    <div class="learning-objectives">
+                        <h4><i class="fa-solid fa-bullseye"></i> Tujuan Pembelajaran</h4>
+                        <p>Peserta didik mampu mengidentifikasi Eksplorasi Ragam Hias Sederhana Nusantara dengan tepat dan interaktif.</p>
+                    </div>
+
+                    <button class="btn btn-primary" onclick="startLearning()">
+                        Mulai Belajar <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-illustration">
+                        <div style="text-align: center; font-weight: 800; color: var(--primary-dark)">
+                            <i class="fa-solid fa-palette"></i> Ragam Hias Nusantara
+                        </div>
+                        <div class="illustration-grid">
+                            <div class="ill-card">
+                                <i class="fa-solid fa-leaf"></i>
+                                <span>Flora</span>
+                            </div>
+                            <div class="ill-card">
+                                <i class="fa-solid fa-shrimp"></i>
+                                <span>Fauna</span>
+                            </div>
+                            <div class="ill-card">
+                                <i class="fa-solid fa-shapes"></i>
+                                <span>Geometris</span>
+                            </div>
+                            <div class="ill-card">
+                                <i class="fa-solid fa-user-astronaut"></i>
+                                <span>Figuratif</span>
+                            </div>
+                        </div>
+                        <div style="font-size: 0.75rem; text-align: center; color: #5c677d;">
+                            Pilihan motif yang indah & kaya budaya
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. MATERI PAGE -->
+        <section id="materi" class="page">
+            <div class="materi-layout">
+                <aside class="materi-sidebar">
+                    <h4>Topik Belajar</h4>
+                    <ul class="materi-nav-list">
+                        <li>
+                            <button class="materi-nav-btn active" onclick="switchMateri('pengertian', this)">
+                                <span>Apa itu Ragam Hias?</span> <i class="fa-solid fa-chevron-right"></i>
+                            </button>
+                        </li>
+                        <li>
+                            <button class="materi-nav-btn" onclick="switchMateri('jenis', this)">
+                                <span>Jenis-Jenis Ragam Hias</span> <i class="fa-solid fa-chevron-right"></i>
+                            </button>
+                        </li>
+                        <li>
+                            <button class="materi-nav-btn" onclick="switchMateri('motif', this)">
+                                <span>Koleksi Motif Nusantara</span> <i class="fa-solid fa-chevron-right"></i>
+                            </button>
+                        </li>
+                    </ul>
+                </aside>
+
+                <div class="materi-content-area">
+                    <!-- Sub-Materi 1 -->
+                    <div id="materi-pengertian" class="materi-content-card active card">
+                        <h2 style="color: var(--primary-dark); margin-bottom: 15px;"><i class="fa-solid fa-circle-question"></i> Pengertian Ragam Hias</h2>
+                        <p style="line-height: 1.6; margin-bottom: 15px;">
+                            <strong>Ragam hias</strong> atau juga dikenal dengan istilah <span class="text-highlight">Ornamen</span> adalah bentuk karya seni rupa yang dibuat dengan tujuan untuk menghias, memperindah, atau menambah nilai estetis pada suatu benda atau bidang datar.
+                        </p>
+                        <p style="line-height: 1.6; margin-bottom: 15px;">
+                            Karya ini dapat berupa pola berulang yang digambar, dipahat, atau dicetak pada media kayu, kain, logam, batu, atau keramik. Di Nusantara, ragam hias bukan sekadar hiasan biasa, melainkan media komunikasi budaya yang memiliki makna simbolis luhur dan filosofi spiritual tersendiri.
+                        </p>
+                        <div class="materi-interactive-click" onclick="toggleInteractiveDetail(this)">
+                            <i class="fa-solid fa-lightbulb" style="color: #ffd166; margin-right: 8px;"></i>
+                            <strong>Info Interaktif: Klik untuk mengetahui asal istilah Ornamen!</strong>
+                            <div class="popover-detail">
+                                Istilah "Ornamen" berasal dari bahasa Latin <em>"Ornare"</em> yang berarti menghias atau mempercantik. Di Indonesia, perkembangan ornamen dipengaruhi oleh budaya lokal purba, Hindu-Buddha, Islam, hingga kolonial Barat.
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Sub-Materi 2 -->
+                    <div id="materi-jenis" class="materi-content-card card">
+                        <h2 style="color: var(--primary-dark); margin-bottom: 15px;"><i class="fa-solid fa-shapes"></i> Jenis-Jenis Ragam Hias</h2>
+                        <p style="line-height: 1.6; margin-bottom: 15px;">
+                            Berdasarkan objek atau bentuk dasarnya, ragam hias dibagi menjadi 4 kategori utama:
+                        </p>
+                        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px; margin-top: 15px;">
+                            <div style="background: var(--gray-light); padding: 15px; border-radius: 12px; border-left: 4px solid var(--primary);">
+                                <h5 style="font-weight: 700; color: var(--primary-dark);"><i class="fa-solid fa-leaf"></i> 1. Ragam Hias Flora</h5>
+                                <p style="font-size: 0.85rem; margin-top: 5px;">Menggunakan bentuk tumbuh-tumbuhan (daun, bunga, kuncup, biji, akar) sebagai objek utama.</p>
+                            </div>
+                            <div style="background: var(--gray-light); padding: 15px; border-radius: 12px; border-left: 4px solid var(--primary);">
+                                <h5 style="font-weight: 700; color: var(--primary-dark);"><i class="fa-solid fa-shrimp"></i> 2. Ragam Hias Fauna</h5>
+                                <p style="font-size: 0.85rem; margin-top: 5px;">Menggunakan bentuk hewan (burung, ikan, gajah, naga) sebagai bentuk dasar stilasi dekorasi.</p>
+                            </div>
+                            <div style="background: var(--gray-light); padding: 15px; border-radius: 12px; border-left: 4px solid var(--primary);">
+                                <h5 style="font-weight: 700; color: var(--primary-dark);"><i class="fa-solid fa-shapes"></i> 3. Ragam Hias Geometris</h5>
+                                <p style="font-size: 0.85rem; margin-top: 5px;">Mengembangkan pola dasar matematika seperti garis, kotak, segitiga, lingkaran, dan pilin.</p>
+                            </div>
+                            <div style="background: var(--gray-light); padding: 15px; border-radius: 12px; border-left: 4px solid var(--primary);">
+                                <h5 style="font-weight: 700; color: var(--primary-dark);"><i class="fa-solid fa-user-astronaut"></i> 4. Ragam Hias Figuratif</h5>
+                                <p style="font-size: 0.85rem; margin-top: 5px;">Berupa stilasi atau penyederhanaan bentuk tubuh manusia yang digambar secara dekoratif.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Sub-Materi 3 -->
+                    <div id="materi-motif" class="materi-content-card card">
+                        <h2 style="color: var(--primary-dark); margin-bottom: 15px;"><i class="fa-solid fa-images"></i> Contoh Motif Ragam Hias Nusantara</h2>
+                        <p style="line-height: 1.6; margin-bottom: 10px;">
+                            Berikut adalah beberapa contoh ragam hias tradisional yang sangat ikonik di Indonesia. Klik salah satu kartu di bawah untuk mempelajari maknanya!
+                        </p>
+                        
+                        <div class="motif-gallery">
+                            <div class="motif-item" onclick="showMotifDetail('batik', this)">
+                                <div class="motif-svg-wrapper">
+                                    <svg width="80" height="80" viewBox="0 0 100 100">
+                                        <!-- Batik Parang Simplified SVG -->
+                                        <g stroke="var(--primary)" stroke-width="3" fill="none">
+                                            <path d="M10 10 L40 40 M20 10 L50 40 M30 10 L60 40" />
+                                            <path d="M40 40 L70 70 M50 40 L80 70 M60 40 L90 70" />
+                                            <circle cx="25" cy="25" r="4" fill="var(--primary)" />
+                                            <circle cx="55" cy="55" r="4" fill="var(--primary)" />
+                                        </g>
+                                    </svg>
+                                </div>
+                                <p>Motif Parang</p>
+                            </div>
+                            <div class="motif-item" onclick="showMotifDetail('tumpal', this)">
+                                <div class="motif-svg-wrapper">
+                                    <svg width="80" height="80" viewBox="0 0 100 100">
+                                        <!-- Tumpal Triangle SVG -->
+                                        <g stroke="var(--primary)" stroke-width="3" fill="none">
+                                            <polygon points="20,80 50,20 80,80" />
+                                            <polygon points="35,80 50,50 65,80" />
+                                            <line x1="20" y1="80" x2="80" y2="80" />
+                                        </g>
+                                    </svg>
+                                </div>
+                                <p>Motif Tumpal</p>
+                            </div>
+                            <div class="motif-item" onclick="showMotifDetail('megamendung', this)">
+                                <div class="motif-svg-wrapper">
+                                    <svg width="80" height="80" viewBox="0 0 100 100">
+                                        <!-- Mega Mendung Simplified SVG -->
+                                        <g stroke="var(--primary)" stroke-width="3" fill="none">
+                                            <path d="M20 50 Q30 30, 50 50 T80 50" />
+                                            <path d="M30 60 Q40 45, 55 60 T70 60" />
+                                        </g>
+                                    </svg>
+                                </div>
+                                <p>Mega Mendung</p>
+                            </div>
+                        </div>
+
+                        <div id="motif-detail-box" style="margin-top: 20px; display: none; padding: 15px; background: var(--primary-light); border-radius: 12px; border: 1px solid var(--primary);">
+                            <h4 id="motif-detail-title" style="color: var(--primary-dark); font-weight: 700; margin-bottom: 5px;">Detail Motif</h4>
+                            <p id="motif-detail-desc" style="font-size: 0.9rem; line-height: 1.5;"></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. LATIHAN (INTERAKTIF) PAGE -->
+        <section id="latihan" class="page">
+            <div class="latihan-dashboard">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
+                    <h3 style="color: var(--primary-dark); font-weight: 800;">Evaluasi Pembelajaran</h3>
+                    <span id="latihan-progress-text" style="font-weight: 700; font-size: 0.9rem; color: var(--primary);">Latihan 1 dari 3</span>
+                </div>
+                
+                <div class="latihan-progress-bar">
+                    <div id="progress-fill" class="progress-fill"></div>
+                </div>
+
+                <!-- LATIHAN A: BENAR - SALAH -->
+                <div id="exercise-1" class="exercise-card active">
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
+                        <span style="background: var(--primary-light); color: var(--primary-dark); padding: 5px 12px; border-radius: 20px; font-weight: 700; font-size: 0.8rem;">Bagian 1: Benar / Salah</span>
+                    </div>
+                    <h3 style="font-size: 1.2rem; line-height: 1.5; margin-bottom: 15px;">Apakah pernyataan berikut benar atau salah?</h3>
+                    <p style="font-size: 1.1rem; font-weight: 600; padding: 15px; background: var(--gray-light); border-radius: 12px; border-left: 5px solid var(--primary); line-height: 1.5;">
+                        "Motif Mega Mendung dari Cirebon memiliki bentuk khas menyerupai awan bergelombang dengan gradasi warna yang melambangkan ketenangan jiwa."
+                    </p>
+                    
+                    <div class="bs-options">
+                        <button class="bs-btn bs-btn-benar" onclick="checkBenarSalah(true)">
+                            <i class="fa-solid fa-circle-check" style="font-size: 1.8rem;"></i>
+                            BENAR
+                        </button>
+                        <button class="bs-btn bs-btn-salah" onclick="checkBenarSalah(false)">
+                            <i class="fa-solid fa-circle-xmark" style="font-size: 1.8rem;"></i>
+                            SALAH
+                        </button>
+                    </div>
+
+                    <div id="fb-1" class="feedback-area"></div>
+                </div>
+
+                <!-- LATIHAN B: MENCOCOKKAN -->
+                <div id="exercise-2" class="exercise-card">
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
+                        <span style="background: var(--primary-light); color: var(--primary-dark); padding: 5px 12px; border-radius: 20px; font-weight: 700; font-size: 0.8rem;">Bagian 2: Mencocokkan</span>
+                    </div>
+                    <h3 style="font-size: 1.2rem; line-height: 1.5; margin-bottom: 10px;">Hubungkan Motif di sebelah kiri dengan keterangan yang sesuai di sebelah kanan!</h3>
+                    <p style="font-size: 0.85rem; color: #5c677d; margin-bottom: 15px;"><i class="fa-solid fa-info-circle"></i> Klik nama motif terlebih dahulu, lalu klik penjelasan pasangannya.</p>
+                    
+                    <div class="matching-container">
+                        <!-- Kolom Motif -->
+                        <div class="matching-column" id="col-motifs">
+                            <div class="match-node" data-match="parang" onclick="selectMatchNode(this, 'left')">Motif Parang</div>
+                            <div class="match-node" data-match="tumpal" onclick="selectMatchNode(this, 'left')">Motif Tumpal</div>
+                        </div>
+                        <!-- Kolom Penjelasan -->
+                        <div class="matching-column" id="col-descs">
+                            <div class="match-node" data-match="tumpal" onclick="selectMatchNode(this, 'right')">Berbentuk segitiga runcing lambang kesuburan & kosmis</div>
+                            <div class="match-node" data-match="parang" onclick="selectMatchNode(this, 'right')">Motif jalinan menyerupai huruf S melambangkan jalinan hidup abadi</div>
+                        </div>
+                    </div>
+
+                    <div id="fb-2" class="feedback-area"></div>
+                </div>
+
+                <!-- LATIHAN C: DRAG & DROP -->
+                <div id="exercise-3" class="exercise-card">
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
+                        <span style="background: var(--primary-light); color: var(--primary-dark); padding: 5px 12px; border-radius: 20px; font-weight: 700; font-size: 0.8rem;">Bagian 3: Drag & Drop</span>
+                    </div>
+                    <h3 style="font-size: 1.2rem; line-height: 1.5;">Klasifikasikan jenis ragam hias ke dalam kategori yang sesuai!</h3>
+                    
+                    <div class="drag-drop-container">
+                        <div class="drag-items-pool" id="items-pool">
+                            <div class="drag-item" draggable="true" id="drag-1" data-category="geometris" ondragstart="drag(event)">Motif Pilin</div>
+                            <div class="drag-item" draggable="true" id="drag-2" data-category="organik" ondragstart="drag(event)">Bentuk Teratai</div>
+                            <div class="drag-item" draggable="true" id="drag-3" data-category="organik" ondragstart="drag(event)">Burung Cendrawasih</div>
+                            <div class="drag-item" draggable="true" id="drag-4" data-category="geometris" ondragstart="drag(event)">Motif Swastika</div>
+                        </div>
+
+                        <div class="drop-zones-grid">
+                            <div class="drop-zone" id="zone-geometris" data-category="geometris" ondragover="allowDrop(event)" ondragleave="dragLeave(event)" ondrop="drop(event)">
+                                <h5>Kategori Geometris</h5>
+                            </div>
+                            <div class="drop-zone" id="zone-organik" data-category="organik" ondragover="allowDrop(event)" ondragleave="dragLeave(event)" ondrop="drop(event)">
+                                <h5>Kategori Organik (Flora/Fauna)</h5>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="fb-3" class="feedback-area"></div>
+                </div>
+
+                <!-- NAVIGATION LATIHAN -->
+                <div class="exercise-nav">
+                    <button class="btn btn-secondary" id="btn-prev-ex" onclick="changeExercise(-1)" disabled>
+                        <i class="fa-solid fa-arrow-left"></i> Sebelumnya
+                    </button>
+                    <button class="btn btn-primary" id="btn-next-ex" onclick="changeExercise(1)">
+                        Selanjutnya <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. REFLEKSI PAGE -->
+        <section id="refleksi" class="page">
+            <div class="refleksi-form card">
+                <div style="text-align: center; margin-bottom: 30px;">
+                    <i class="fa-solid fa-brain" style="font-size: 3rem; color: var(--primary); margin-bottom: 15px;"></i>
+                    <h2 style="color: var(--primary-dark); font-weight: 800;">Lembar Refleksi Pembelajaran</h2>
+                    <p style="color: #5c677d;">Ungkapkan pemahamanmu hari ini secara jujur untuk mencatat progres belajarmu!</p>
+                </div>
+
+                <div class="refleksi-card">
+                    <h4>1. Apa saja hal baru yang kamu pelajari mengenai Ragam Hias hari ini?</h4>
+                    <textarea class="refleksi-textarea" id="ref-q1" placeholder="Ketik jawabanmu di sini..."></textarea>
+                </div>
+
+                <div class="refleksi-card">
+                    <h4>2. Sebutkan motif ragam hias nusantara yang menurutmu paling unik & jelaskan alasannya!</h4>
+                    <textarea class="refleksi-textarea" id="ref-q2" placeholder="Ketik jawabanmu di sini..."></textarea>
+                </div>
+
+                <div style="text-align: right; margin-top: 15px;">
+                    <button class="btn btn-primary" onclick="saveReflection()">
+                        <i class="fa-solid fa-floppy-disk"></i> Simpan Hasil Refleksi
+                    </button>
+                </div>
+                
+                <div id="reflection-toast" style="display: none; margin-top: 20px; padding: 15px; background: #eafaf1; border-radius: 12px; color: #1b4d3e; font-weight: 700; text-align: center; border: 1px solid var(--success);">
+                    <i class="fa-solid fa-circle-check"></i> Refleksi berhasil disimpan di browser Anda!
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. PENGEMBANG PAGE -->
+        <section id="pengembang" class="page">
+            <div class="developer-section card">
+                <div class="dev-avatar">
+                    <i class="fa-solid fa-user-tie"></i>
+                </div>
+                <h3>Setyaningsih</h3>
+                <p class="role">Pengembang Media Pembelajaran</p>
+                
+                <p style="line-height: 1.6; color: #5c677d; margin-bottom: 25px;">
+                    Selamat datang di aplikasi "Eksplorasi Ragam Hias Sederhana". Media pembelajaran interaktif ini didesain khusus guna membimbing peserta didik tingkat dasar agar mampu mengapresiasi keindahan budaya nusantara dengan cara yang ceria dan menantang.
+                </p>
+
+                <div style="border-top: 1px solid var(--gray-border); padding-top: 20px;">
+                    <p style="font-size: 0.9rem; font-weight: 700; color: var(--primary-dark); margin-bottom: 12px;">HUBUNGI PENGEMBANG</p>
+                    <div class="dev-socials">
+                        <span class="btn btn-secondary" style="font-size: 0.85rem;" onclick="playClickSound()"><i class="fa-solid fa-envelope"></i> setyaningsih@sch.id</span>
+                        <span class="btn btn-secondary" style="font-size: 0.85rem;" onclick="playClickSound()"><i class="fa-solid fa-school"></i> SD Nusantara Sinergi</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- PROFILE INPUT DIALOG (MODAL OVERLAY) -->
+    <div class="modal-overlay" id="profile-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <i class="fa-solid fa-user-circle"></i>
+                <h3>Profil Pembelajar</h3>
+                <p style="color: #5c677d; font-size: 0.85rem; margin-top: 5px;">Silakan isi identitasmu sebelum memulai pembelajaran</p>
+            </div>
+            <div class="form-group">
+                <label for="student-name">Nama Lengkap</label>
+                <input type="text" id="student-name" class="form-control" placeholder="Contoh: Budi Santoso" required>
+            </div>
+            <div class="form-group">
+                <label for="student-class">Kelas</label>
+                <input type="text" id="student-class" class="form-control" placeholder="Contoh: 5-A atau VI" required>
+            </div>
+            <div class="form-group">
+                <label for="student-school">Asal Sekolah</label>
+                <input type="text" id="student-school" class="form-control" placeholder="Contoh: SDN Merdeka" required>
+            </div>
+            <button class="btn btn-primary" style="width: 100%; margin-top: 10px;" onclick="saveProfile()">
+                Mulai Pembelajaran <i class="fa-solid fa-rocket"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- JAVASCRIPT LOGIC -->
+    <script>
+        // WEB AUDIO SYSTEM (SINTETIS - Tanpa File Eksternal)
+        const audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        let bgmInterval = null;
+        let isAudioOn = false;
+
+        // Sound Effects Synth
+        function playTone(freq, duration, type = 'sine', gainVal = 0.1) {
+            if (!isAudioOn) return;
+            try {
+                const osc = audioCtx.createOscillator();
+                const gainNode = audioCtx.createGain();
+                
+                osc.connect(gainNode);
+                gainNode.connect(audioCtx.destination);
+                
+                osc.type = type;
+                osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
+                
+                gainNode.gain.setValueAtTime(gainVal, audioCtx.currentTime);
+                gainNode.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + duration);
+                
+                osc.start();
+                osc.stop(audioCtx.currentTime + duration);
+            } catch (e) {
+                console.log("Audio Error", e);
+            }
+        }
+
+        // SFX Klik
+        function playClickSound() {
+            playTone(800, 0.1, 'triangle', 0.15);
+        }
+
+        // SFX Jawaban Benar
+        function playCorrectSound() {
+            playTone(523.25, 0.1, 'sine', 0.15); // C5
+            setTimeout(() => playTone(659.25, 0.15, 'sine', 0.15), 80); // E5
+            setTimeout(() => playTone(783.99, 0.25, 'sine', 0.15), 160); // G5
+        }
+
+        // SFX Jawaban Salah
+        function playWrongSound() {
+            playTone(293.66, 0.2, 'sawtooth', 0.12); // D4
+            setTimeout(() => playTone(220.00, 0.3, 'sawtooth', 0.12), 150); // A3
+        }
+
+        // SFX Drag & Drop Drop
+        function playDropSound() {
+            playTone(400, 0.15, 'sine', 0.15);
+            setTimeout(() => playTone(600, 0.1, 'sine', 0.1), 50);
+        }
+
+        // BGM Generator (Loop lagu ramah & lembut sederhana)
+        function playBGM() {
+            if (!isAudioOn) return;
+            const melody = [523, 587, 659, 698, 784, 880, 988, 1047];
+            let index = 0;
+            
+            bgmInterval = setInterval(() => {
+                if (Math.random() > 0.3) {
+                    playTone(melody[index], 0.6, 'sine', 0.03); // Volume sangat pelan
+                }
+                index = (index + 1) % melody.length;
+            }, 600);
+        }
+
+        function stopBGM() {
+            if (bgmInterval) {
+                clearInterval(bgmInterval);
+                bgmInterval = null;
+            }
+        }
+
+        function toggleAudio() {
+            isAudioOn = !isAudioOn;
+            const btn = document.getElementById('audio-toggle');
+            if (isAudioOn) {
+                btn.classList.add('active');
+                btn.innerHTML = '<i class="fa-solid fa-volume-high"></i>';
+                if (audioCtx.state === 'suspended') {
+                    audioCtx.resume();
+                }
+                playBGM();
+                playClickSound();
+            } else {
+                btn.classList.remove('active');
+                btn.innerHTML = '<i class="fa-solid fa-volume-xmark"></i>';
+                stopBGM();
+            }
+        }
+
+        // NAVIGATION SYSTEM
+        function switchPage(pageId, navElement) {
+            playClickSound();
+            
+            // Nonaktifkan semua halaman
+            const pages = document.querySelectorAll('.page');
+            pages.forEach(p => p.classList.remove('active'));
+
+            // Aktifkan halaman target
+            const targetPage = document.getElementById(pageId);
+            if (targetPage) {
+                targetPage.classList.add('active');
+            }
+
+            // Update status aktif navigasi navbar
+            const navLinks = document.querySelectorAll('.nav-link');
+            navLinks.forEach(link => link.classList.remove('active'));
+            if (navElement) {
+                navElement.classList.add('active');
+            }
+        }
+
+        function startLearning() {
+            // Pindahkan halaman ke halaman Materi
+            const navMateri = document.querySelector('.nav-link[onclick*="materi"]');
+            switchPage('materi', navMateri);
+        }
+
+        // SUB-MATERI NAVIGATION
+        function switchMateri(materiId, element) {
+            playClickSound();
+            // Nonaktifkan semua tab konten materi
+            const contents = document.querySelectorAll('.materi-content-card');
+            contents.forEach(c => c.classList.remove('active'));
+
+            // Aktifkan konten terpilih
+            document.getElementById('materi-' + materiId).classList.add('active');
+
+            // Update status tombol sidebar
+            const buttons = document.querySelectorAll('.materi-nav-btn');
+            buttons.forEach(b => b.classList.remove('active'));
+            element.classList.add('active');
+        }
+
+        // MATERI INTERACTION (CLICK TO REVEAL)
+        function toggleInteractiveDetail(element) {
+            playClickSound();
+            const popover = element.querySelector('.popover-detail');
+            if (popover.style.display === 'block') {
+                popover.style.display = 'none';
+            } else {
+                popover.style.display = 'block';
+            }
+        }
+
+        const motifDetails = {
+            batik: "Motif Parang adalah salah satu motif batik tertua di Indonesia. Bentuknya yang saling berkesinambungan membentuk huruf S diagonal menggambarkan gelombang samudera yang dinamis serta melambangkan semangat kerja keras yang tidak pernah putus dalam menghadapi rintangan kehidupan.",
+            tumpal: "Motif Tumpal memiliki pola dasar geometris berupa segitiga sama kaki. Sejak zaman prasejarah, motif ini telah digunakan sebagai simbol keselarasan alam semesta, lambang perlindungan spiritual, serta pengharapan atas kesuburan jasmani maupun rohani.",
+            megamendung: "Mega Mendung merupakan karya seni ikonik asal Cirebon yang menampilkan rupa awan bergelung anggun dengan gradasi berlapis. Pola ini mengajarkan makna filosofi tentang ketenangan jiwa, kepemimpinan yang mengayomi, serta pengendalian emosi layaknya mendung membawa hujan pembawa berkah."
+        };
+
+        function showMotifDetail(motifId, element) {
+            playClickSound();
+            const detailBox = document.getElementById('motif-detail-box');
+            const titleBox = document.getElementById('motif-detail-title');
+            const descBox = document.getElementById('motif-detail-desc');
+
+            // Reset border dari item sejenis
+            document.querySelectorAll('.motif-item').forEach(el => {
+                el.style.borderColor = 'var(--gray-border)';
+                el.style.background = 'var(--gray-light)';
+            });
+
+            // Beri tanda pada item terpilih
+            element.style.borderColor = 'var(--primary)';
+            element.style.background = 'var(--primary-light)';
+
+            titleBox.innerText = motifId === 'batik' ? 'Motif Parang (Batik)' : (motifId === 'tumpal' ? 'Motif Tumpal' : 'Mega Mendung Cirebon');
+            descBox.innerText = motifDetails[motifId];
+            detailBox.style.display = 'block';
+        }
+
+        // EVALUASI & LATIHAN INTERAKTIF STATE
+        let currentExercise = 1;
+        const totalExercises = 3;
+
+        function updateExerciseProgress() {
+            const progressPct = ((currentExercise) / totalExercises) * 100;
+            document.getElementById('progress-fill').style.width = progressPct + '%';
+            document.getElementById('latihan-progress-text').innerText = `Latihan ${currentExercise} dari ${totalExercises}`;
+
+            // Sembunyikan dan tampilkan tombol navigasi latihan secara adaptif
+            document.getElementById('btn-prev-ex').disabled = currentExercise === 1;
+            if (currentExercise === totalExercises) {
+                document.getElementById('btn-next-ex').innerHTML = 'Selesai Latihan <i class="fa-solid fa-check-double"></i>';
+            } else {
+                document.getElementById('btn-next-ex').innerHTML = 'Selanjutnya <i class="fa-solid fa-arrow-right"></i>';
+            }
+        }
+
+        function changeExercise(direction) {
+            playClickSound();
+
+            if (direction === 1 && currentExercise === totalExercises) {
+                // Selesai klik tombol akhir, arahkan siswa ke refleksi
+                const navRefleksi = document.querySelector('.nav-link[onclick*="refleksi"]');
+                switchPage('refleksi', navRefleksi);
+                return;
+            }
+
+            // Sembunyikan exercise aktif saat ini
+            document.getElementById('exercise-' + currentExercise).classList.remove('active');
+
+            // Mutasi state index latihan
+            currentExercise += direction;
+            if (currentExercise < 1) currentExercise = 1;
+            if (currentExercise > totalExercises) currentExercise = totalExercises;
+
+            // Munculkan exercise baru
+            document.getElementById('exercise-' + currentExercise).classList.add('active');
+
+            updateExerciseProgress();
+        }
+
+        // LATIHAN A: BENAR / SALAH LOGIC
+        function checkBenarSalah(userAnswer) {
+            const feedback = document.getElementById('fb-1');
+            feedback.style.display = 'block';
+
+            // Beri penanda tombol mana yang dipilih
+            const btnB = document.querySelector('.bs-btn-benar');
+            const btnS = document.querySelector('.bs-btn-salah');
+
+            if (userAnswer === true) {
+                btnB.classList.add('selected');
+                btnS.classList.remove('selected');
+                
+                // Jawaban Benar
+                playCorrectSound();
+                feedback.className = "feedback-area feedback-correct";
+                feedback.innerHTML = '<i class="fa-solid fa-circle-check"></i> <strong>Luar Biasa, Jawabanmu Benar!</strong> Motif Mega Mendung memang bermakna ketenangan hati dan mengajarkan pentingnya menahan amarah.';
+            } else {
+                btnS.classList.add('selected');
+                btnB.classList.remove('selected');
+
+                // Jawaban Salah
+                playWrongSound();
+                feedback.className = "feedback-area feedback-wrong";
+                feedback.innerHTML = '<i class="fa-solid fa-circle-xmark"></i> <strong>Kurang Tepat, Silakan Coba Lagi!</strong> Pernyataan di atas adalah benar, coba dibaca sekali lagi penjelasannya ya.';
+            }
+        }
+
+        // LATIHAN B: MENCOCOKKAN (MATCHING) LOGIC
+        let selectedLeftNode = null;
+        let selectedRightNode = null;
+        let pairCounts = 0;
+
+        function selectMatchNode(node, column) {
+            playClickSound();
+
+            if (node.classList.contains('paired')) return;
+
+            if (column === 'left') {
+                // Pilih node kiri
+                document.querySelectorAll('#col-motifs .match-node').forEach(el => el.classList.remove('selected'));
+                node.classList.add('selected');
+                selectedLeftNode = node;
+            } else if (column === 'right') {
+                // Pilih node kanan
+                document.querySelectorAll('#col-descs .match-node').forEach(el => el.classList.remove('selected'));
+                node.classList.add('selected');
+                selectedRightNode = node;
+            }
+
+            // Jika keduanya sudah dipilih, cocokkan!
+            if (selectedLeftNode && selectedRightNode) {
+                const matchValLeft = selectedLeftNode.getAttribute('data-match');
+                const matchValRight = selectedRightNode.getAttribute('data-match');
+                const feedback = document.getElementById('fb-2');
+
+                if (matchValLeft === matchValRight) {
+                    // Berhasil dicocokkan
+                    playCorrectSound();
+                    selectedLeftNode.className = "match-node paired";
+                    selectedRightNode.className = "match-node paired";
+                    
+                    selectedLeftNode = null;
+                    selectedRightNode = null;
+                    pairCounts++;
+
+                    if (pairCounts === 2) {
+                        feedback.style.display = 'block';
+                        feedback.className = "feedback-area feedback-correct";
+                        feedback.innerHTML = '<i class="fa-solid fa-check-double"></i> <strong>Sempurna!</strong> Kamu telah berhasil memasangkan seluruh motif nusantara ini dengan penjelasannya yang tepat!';
+                    }
+                } else {
+                    // Gagal dicocokkan
+                    playWrongSound();
+                    feedback.style.display = 'block';
+                    feedback.className = "feedback-area feedback-wrong";
+                    feedback.innerHTML = '<i class="fa-solid fa-triangle-exclamation"></i> <strong>Ups, Pasangannya Kurang Tepat!</strong> Silakan pilih alternatif pencocokan lainnya.';
+                    
+                    // Reset selection setelah jeda singkat
+                    setTimeout(() => {
+                        if (selectedLeftNode) selectedLeftNode.classList.remove('selected');
+                        if (selectedRightNode) selectedRightNode.classList.remove('selected');
+                        selectedLeftNode = null;
+                        selectedRightNode = null;
+                    }, 800);
+                }
+            }
+        }
+
+        // LATIHAN C: DRAG & DROP LOGIC
+        let correctDropCount = 0;
+
+        function allowDrop(ev) {
+            ev.preventDefault();
+            ev.currentTarget.classList.add('drag-over');
+        }
+
+        function dragLeave(ev) {
+            ev.currentTarget.classList.remove('drag-over');
+        }
+
+        function drag(ev) {
+            ev.dataTransfer.setData("text", ev.target.id);
+        }
+
+        function drop(ev) {
+            ev.preventDefault();
+            const targetZone = ev.currentTarget;
+            targetZone.classList.remove('drag-over');
+
+            const data = ev.dataTransfer.getData("text");
+            const draggedElement = document.getElementById(data);
+            
+            const elementCategory = draggedElement.getAttribute('data-category');
+            const zoneCategory = targetZone.getAttribute('data-category');
+            const feedback = document.getElementById('fb-3');
+
+            if (elementCategory === zoneCategory) {
+                // Drop Berhasil & Tepat
+                playDropSound();
+                targetZone.appendChild(draggedElement);
+                draggedElement.setAttribute('draggable', 'false');
+                draggedElement.style.background = '#eafaf1';
+                draggedElement.style.borderColor = 'var(--success)';
+                draggedElement.style.color = '#1b4d3e';
+                draggedElement.style.cursor = 'default';
+                
+                correctDropCount++;
+
+                if (correctDropCount === 4) {
+                    playCorrectSound();
+                    feedback.style.display = 'block';
+                    feedback.className = "feedback-area feedback-correct";
+                    feedback.innerHTML = '<i class="fa-solid fa-trophy"></i> <strong>Hebat Sekali!</strong> Seluruh ragam hias berhasil dikelompokkan dengan benar dan presisi!';
+                }
+            } else {
+                // Drop Salah Kategori
+                playWrongSound();
+                feedback.style.display = 'block';
+                feedback.className = "feedback-area feedback-wrong";
+                feedback.innerHTML = '<i class="fa-solid fa-xmark"></i> <strong>Klasifikasi Kurang Sesuai!</strong> Pikirkan kembali karakteristik dasar dari ragam hias tersebut.';
+            }
+        }
+
+        // FULLSCREEN SYSTEM
+        function toggleFullScreen() {
+            playClickSound();
+            const fsBtn = document.getElementById('fs-toggle');
+            
+            if (!document.fullscreenElement && !document.webkitFullscreenElement) {
+                // Masuk Fullscreen
+                const docEl = document.documentElement;
+                if (docEl.requestFullscreen) {
+                    docEl.requestFullscreen();
+                } else if (docEl.webkitRequestFullscreen) {
+                    docEl.webkitRequestFullscreen();
+                }
+                fsBtn.innerHTML = '<i class="fa-solid fa-compress"></i>';
+                fsBtn.classList.add('active');
+            } else {
+                // Keluar Fullscreen
+                if (document.exitFullscreen) {
+                    document.exitFullscreen();
+                } else if (document.webkitExitFullscreen) {
+                    document.webkitExitFullscreen();
+                }
+                fsBtn.innerHTML = '<i class="fa-solid fa-expand"></i>';
+                fsBtn.classList.remove('active');
+            }
+        }
+
+        // PROFILE MODAL SYSTEM
+        function openProfileModal() {
+            playClickSound();
+            document.getElementById('profile-modal').classList.add('active');
+        }
+
+        function closeProfileModal() {
+            document.getElementById('profile-modal').classList.remove('active');
+        }
+
+        function saveProfile() {
+            playClickSound();
+            const name = document.getElementById('student-name').value.trim();
+            const sClass = document.getElementById('student-class').value.trim();
+            const school = document.getElementById('student-school').value.trim();
+
+            if (!name || !sClass || !school) {
+                // Buat custom UI toast sederhana jika data kosong
+                const toast = document.createElement('div');
+                toast.style.position = 'fixed';
+                toast.style.bottom = '20px';
+                toast.style.left = '50%';
+                toast.style.transform = 'translateX(-50%)';
+                toast.style.background = 'var(--danger)';
+                toast.style.color = 'white';
+                toast.style.padding = '12px 24px';
+                toast.style.borderRadius = '10px';
+                toast.style.fontWeight = '700';
+                toast.style.zIndex = '1000';
+                toast.innerText = 'Harap isi seluruh kolom identitas!';
+                document.body.appendChild(toast);
+                setTimeout(() => toast.remove(), 2500);
+                return;
+            }
+
+            // Simpan Profil ke Local Storage
+            localStorage.setItem('studentName', name);
+            localStorage.setItem('studentClass', sClass);
+            localStorage.setItem('studentSchool', school);
+
+            // Update UI Bar Identitas
+            document.getElementById('bar-name').innerText = name;
+            document.getElementById('bar-class').innerText = sClass;
+            document.getElementById('bar-school').innerText = school;
+
+            closeProfileModal();
+        }
+
+        function loadProfile() {
+            const name = localStorage.getItem('studentName');
+            const sClass = localStorage.getItem('studentClass');
+            const school = localStorage.getItem('studentSchool');
+
+            if (name && sClass && school) {
+                document.getElementById('bar-name').innerText = name;
+                document.getElementById('bar-class').innerText = sClass;
+                document.getElementById('bar-school').innerText = school;
+
+                // Isi form modal juga
+                document.getElementById('student-name').value = name;
+                document.getElementById('student-class').value = sClass;
+                document.getElementById('student-school').value = school;
+            } else {
+                // Otomatis tawarkan buka modal profil di awal jika kosong
+                setTimeout(() => {
+                    document.getElementById('profile-modal').classList.add('active');
+                }, 500);
+            }
+        }
+
+        // LOCAL STORAGE - REFLECTION
+        function saveReflection() {
+            playClickSound();
+            const q1Value = document.getElementById('ref-q1').value.trim();
+            const q2Value = document.getElementById('ref-q2').value.trim();
+
+            localStorage.setItem('reflection_q1', q1Value);
+            localStorage.setItem('reflection_q2', q2Value);
+
+            const toast = document.getElementById('reflection-toast');
+            toast.style.display = 'block';
+
+            setTimeout(() => {
+                toast.style.display = 'none';
+            }, 4000);
+        }
+
+        function loadReflection() {
+            const q1Value = localStorage.getItem('reflection_q1');
+            const q2Value = localStorage.getItem('reflection_q2');
+
+            if (q1Value) document.getElementById('ref-q1').value = q1Value;
+            if (q2Value) document.getElementById('ref-q2').value = q2Value;
+        }
+
+        // ONLOAD INITIALIZATION
+        window.onload = function() {
+            loadProfile();
+            loadReflection();
+            updateExerciseProgress();
+        };
+    </script>
+</body>
+</html>
